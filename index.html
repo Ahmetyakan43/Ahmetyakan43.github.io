@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahmet Faruk Yakan</title>
+  <meta name="description" content="Ahmet Faruk Yakan — Statistics student at Marmara University building practical Data Science, NLP, and automation projects.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-wrap">
+    <!-- Whisper-Quiet Top Line (No Bulky Navbar) -->
+    <div class="top-meta">
+      <span class="location-line" data-en="Istanbul / Şişli, Turkey" data-tr="İstanbul / Şişli, Türkiye">Istanbul / Şişli, Turkey</span>
+      <div class="lang-links" role="group" aria-label="Language switch">
+        <button type="button" class="lang-link is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+        <span class="lang-sep">/</span>
+        <button type="button" class="lang-link" data-lang-btn="tr" aria-pressed="false">TR</button>
+      </div>
+    </div>
+
+    <!-- Hero -->
+    <header class="hero" role="banner">
+      <div class="hero-copy">
+        <h1 class="hero-name">Ahmet Faruk<br>Yakan</h1>
+        <p class="hero-tagline"
+           data-en="Statistics and data science student who learns by building real systems and exploring different places."
+           data-tr="Veri bilimi ve istatistik öğrencisiyim; gerçek projeler üreterek ve farklı coğrafyalar keşfederek öğreniyorum.">
+          Statistics and data science student who learns by building real systems and exploring different places.
+        </p>
+        <p class="hero-bio"
+           data-en="I am a third-year Statistics student at Marmara University after transferring from Mimar Sinan Fine Arts University. I like turning statistical foundations into working NLP models, fraud pipelines, and everyday automation tools. Alongside coursework, I work part-time in Marmara University's IT department, coordinate events with IEEE Marmara, and travel to new cities and geographies whenever I get the chance."
+           data-tr="Marmara Üniversitesi İstatistik 3. sınıf öğrencisiyim; 1. sınıfı Mimar Sinan Güzel Sanatlar Üniversitesi'nde tamamlayıp yatay geçişle geldim. İstatistiksel temelleri çalışan NLP modellerine, veri akış hatlarına ve günlük otomasyonlara dönüştürmeyi seviyorum. Derslerin yanında Marmara Bilgi İşlem'de yarı zamanlı çalışıyor, IEEE Marmara etkinliklerinde görev alıyor ve fırsat buldukça farklı coğrafyaları keşfediyorum.">
+          I am a third-year Statistics student at Marmara University after transferring from Mimar Sinan Fine Arts University. I like turning statistical foundations into working NLP models, fraud pipelines, and everyday automation tools. Alongside coursework, I work part-time in Marmara University's IT department, coordinate events with IEEE Marmara, and travel to new cities and geographies whenever I get the chance.
+        </p>
+
+        <div class="hero-actions">
+          <a class="pill pill-solid" href="https://github.com/Ahmetyakan43" target="_blank" rel="noopener">GitHub</a>
+          <a class="pill pill-outline" href="https://www.kaggle.com/ahmetyakan" target="_blank" rel="noopener">Kaggle</a>
+          <a class="pill pill-outline" id="heroCvLink" href="assets/Ahmet_Faruk_Yakan_CV_EN.pdf" target="_blank" rel="noopener" data-en="Resume (PDF)" data-tr="Özgeçmiş (PDF)">Resume (PDF)</a>
+          <button type="button" class="pill pill-outline copy-btn" data-email="hisareviahmet@gmail.com" data-en="Copy email" data-tr="E-postayı kopyala">Copy email</button>
+        </div>
+
+        <p class="hero-emails">
+          <button type="button" class="plain-email copy-btn" data-email="hisareviahmet@gmail.com">hisareviahmet@gmail.com</button>
+          <span class="email-dot">·</span>
+          <button type="button" class="plain-email copy-btn" data-email="yakan24@itu.edu.tr">yakan24@itu.edu.tr</button>
+        </p>
+      </div>
+
+      <!-- Clean 4:5 Portrait Frame -->
+      <figure class="hero-portrait">
+        <img src="assets/photos/hero.jpg" alt="Ahmet Faruk Yakan" onload="this.parentElement.classList.add('has-photo')" onerror="this.style.display='none'">
+        <div class="portrait-empty">
+          <span class="empty-init">AFY</span>
+          <span class="empty-sub" data-en="Portrait photo slot (hero.jpg)" data-tr="Portre fotoğrafı alanı (hero.jpg)">Portrait photo slot (hero.jpg)</span>
+        </div>
+      </figure>
+    </header>
+
+    <main>
+      <!-- Things I have built -->
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="sec-head">
+          <h2 id="projects-title" class="sec-title" data-en="Things I have built" data-tr="Geliştirdiğim projeler">Things I have built</h2>
+          <p class="sec-intro"
+             data-en="Selected work spanning a Turkish NLP competition, financial fraud detection, real-time browser AI, empirical statistics, and personal automation."
+             data-tr="Türkçe NLP yarışmasından dolandırıcılık tespitine, tarayıcı tabanlı yapay zekadan ampirik istatistik araştırmasına ve kişisel otomasyona uzanan çalışmalar.">
+            Selected work spanning a Turkish NLP competition, financial fraud detection, real-time browser AI, empirical statistics, and personal automation.
+          </p>
+        </div>
+
+        <div class="projects-stack">
+          <!-- Project 1 -->
+          <article class="proj-row">
+            <div class="proj-visual">
+              <div class="editorial-frame">
+                <div class="ef-top">
+                  <span>KAGGLE · AUG 2025</span>
+                  <strong>0.67787</strong>
+                </div>
+                <div class="ef-center">
+                  <div class="ef-big">20 / 255</div>
+                  <p class="ef-sub">XLM-RoBERTa · LoRA · PyTorch · Hugging Face</p>
+                </div>
+                <div class="ef-steps">
+                  <span>Regex Cleaning</span>
+                  <span>Data Augmentation</span>
+                  <span>Gradient Accumulation</span>
+                </div>
+              </div>
+            </div>
+            <div class="proj-copy">
+              <span class="badge" data-en="Top 20 of 255 teams" data-tr="255 takım arasında ilk 20">Top 20 of 255 teams</span>
+              <h3 class="proj-title" data-en="Hepsiburada NLP Competition" data-tr="Hepsiburada NLP Yarışması">Hepsiburada NLP Competition</h3>
+              <p class="proj-summary"
+                 data-en="Kaggle stage of the TEKNOFEST 2025 Hepsiburada hackathon on Turkish address resolution, built with team Kozmonotlar (August 2025)."
+                 data-tr="Kozmonotlar takımıyla TEKNOFEST 2025 Hepsiburada Türkçe adres çözümleme hackathonunun Kaggle etabı (Ağustos 2025).">
+                Kaggle stage of the TEKNOFEST 2025 Hepsiburada hackathon on Turkish address resolution, built with team Kozmonotlar (August 2025).
+              </p>
+              <ul class="proj-bullets">
+                <li data-en="Classified free-text Turkish addresses by fine-tuning XLM-RoBERTa with LoRA in PyTorch and Hugging Face."
+                    data-tr="PyTorch ve Hugging Face üzerinde XLM-RoBERTa modelini LoRA ile fine-tuning yaparak serbest metin Türkçe adresleri sınıflandırdım.">
+                  Classified free-text Turkish addresses by fine-tuning XLM-RoBERTa with LoRA in PyTorch and Hugging Face.
+                </li>
+                <li data-en="Built an end-to-end pipeline with Regex cleaning, data augmentation, and gradient accumulation to train on limited hardware."
+                    data-tr="Kısıtlı donanımda eğitim için Regex temizleme, veri çoğaltma ve gradient accumulation içeren uçtan uca bir veri işleme hattı kurdum.">
+                  Built an end-to-end pipeline with Regex cleaning, data augmentation, and gradient accumulation to train on limited hardware.
+                </li>
+              </ul>
+              <p class="proj-stack">Python, PyTorch, Hugging Face, XLM-RoBERTa, LoRA</p>
+              <div class="proj-links">
+                <a href="https://www.kaggle.com/ahmetyakan" target="_blank" rel="noopener" data-en="Kaggle profile" data-tr="Kaggle profili">Kaggle profile</a>
+                <a href="https://github.com/Ahmetyakan43" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 (Flipped) -->
+          <article class="proj-row is-flipped">
+            <div class="proj-visual">
+              <div class="editorial-frame">
+                <div class="ef-top">
+                  <span>DAC'24 · YAPI KREDİ TEKNOLOJİ</span>
+                  <strong>Fraud ML</strong>
+                </div>
+                <div class="ef-center">
+                  <div class="ef-big">Precision ↔ Recall</div>
+                  <p class="ef-sub">High-Volume Retail Basket Pipelines · Class Imbalance</p>
+                </div>
+                <div class="ef-steps">
+                  <span>Python ETL</span>
+                  <span>Imbalance Handling</span>
+                  <span>Risk Scoring</span>
+                </div>
+              </div>
+            </div>
+            <div class="proj-copy">
+              <span class="badge" data-en="FinTech & Risk Analytics" data-tr="FinTech ve Risk Analitiği">FinTech &amp; Risk Analytics</span>
+              <h3 class="proj-title" data-en="Yapı Kredi Fraud Detection Project" data-tr="Yapı Kredi Dolandırıcılık Tespiti Projesi">Yapı Kredi Fraud Detection Project</h3>
+              <p class="proj-summary"
+                 data-en="Retail partner fraud modeling project completed during DAC'24, focused on spotting rare anomalies without hurting legitimate checkouts (March – April 2024)."
+                 data-tr="DAC'24 kapsamında yüksek hacimli perakende sepet verilerinde nadir dolandırıcılık vakalarını yakalamaya odaklanan modelleme çalışması (Mart – Nisan 2024).">
+                Retail partner fraud modeling project completed during DAC'24, focused on spotting rare anomalies without hurting legitimate checkouts (March – April 2024).
+              </p>
+              <ul class="proj-bullets">
+                <li data-en="Built Python data pipelines to clean and process large-scale customer basket transactions."
+                    data-tr="Perakende iş ortaklarından gelen yüksek hacimli müşteri sepet verilerini Python ile işleyen veri akış hatları kurdum.">
+                  Built Python data pipelines to clean and process large-scale customer basket transactions.
+                </li>
+                <li data-en="Handled severe class imbalance with regression and classification methods to optimize precision and recall."
+                    data-tr="Ciddi sınıf dengesizliği problemini regresyon ve sınıflandırma teknikleriyle yöneterek precision ve recall dengesini optimize ettim.">
+                  Handled severe class imbalance with regression and classification methods to optimize precision and recall.
+                </li>
+              </ul>
+              <p class="proj-stack">Python, pandas, NumPy, scikit-learn</p>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="proj-row">
+            <div class="proj-visual">
+              <div class="editorial-frame is-hud">
+                <div class="ef-top">
+                  <span>BROWSER AI · 2026</span>
+                  <strong>3D HUD</strong>
+                </div>
+                <div class="ef-center">
+                  <div class="ef-big">MK-LXXXV</div>
+                  <p class="ef-sub">Three.js · MediaPipe Hands · TensorFlow.js COCO-SSD</p>
+                </div>
+                <div class="ef-steps">
+                  <span>Hand Tracking</span>
+                  <span>Object Detection</span>
+                  <span>Turkish Voice</span>
+                </div>
+              </div>
+            </div>
+            <div class="proj-copy">
+              <span class="badge" data-en="Real-Time Browser AI" data-tr="Gerçek Zamanlı Tarayıcı AI">Real-Time Browser AI</span>
+              <h3 class="proj-title">J.A.R.V.I.S. 3D Holographic HUD</h3>
+              <p class="proj-summary"
+                 data-en="Interactive 3D web interface combining live webcam computer vision, hand-gesture controls, and Turkish voice interaction directly in the browser."
+                 data-tr="Doğrudan tarayıcıda çalışan el hareketi takibi, gerçek zamanlı nesne tespiti ve Türkçe sesli komut destekli 3 boyutlu holografik web arayüzü.">
+                Interactive 3D web interface combining live webcam computer vision, hand-gesture controls, and Turkish voice interaction directly in the browser.
+              </p>
+              <ul class="proj-bullets">
+                <li data-en="Integrated Three.js 3D graphics with MediaPipe Hands gesture tracking and TensorFlow.js COCO-SSD live object detection."
+                    data-tr="Three.js 3B sahnesini MediaPipe Hands el hareketi takibi ve TensorFlow.js COCO-SSD gerçek zamanlı nesne tespitiyle birleştirdim.">
+                  Integrated Three.js 3D graphics with MediaPipe Hands gesture tracking and TensorFlow.js COCO-SSD live object detection.
+                </li>
+                <li data-en="Added Turkish speech recognition and synthesis for hands-free conversational interaction."
+                    data-tr="Eller serbest kullanım için Türkçe sesli komut algılama ve ses sentezi ekledim.">
+                  Added Turkish speech recognition and synthesis for hands-free conversational interaction.
+                </li>
+              </ul>
+              <p class="proj-stack">JavaScript, Three.js, MediaPipe Hands, TensorFlow.js, HTML/CSS</p>
+              <div class="proj-links">
+                <a href="https://github.com/Ahmetyakan43" target="_blank" rel="noopener" data-en="Source on GitHub" data-tr="GitHub'da incele">Source on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 (Flipped: Empirical Study + Clinical ML + Habercan Private Bot) -->
+          <article class="proj-row is-flipped">
+            <div class="proj-visual">
+              <div class="editorial-frame">
+                <div class="ef-top">
+                  <span>STATISTICS &amp; AUTOMATION · 2026</span>
+                  <strong>N = 128</strong>
+                </div>
+                <div class="ef-center">
+                  <div class="ef-big">Inference &amp; Bots</div>
+                  <p class="ef-sub">Mann-Whitney U · Independent t-test · Daily Telegram Digest</p>
+                </div>
+                <div class="ef-steps">
+                  <span>Athlete Study</span>
+                  <span>Heart Risk ML</span>
+                  <span>Habercan Bot</span>
+                </div>
+              </div>
+            </div>
+            <div class="proj-copy">
+              <span class="badge" data-en="Statistics & Automation" data-tr="İstatistik ve Otomasyon">Statistics &amp; Automation</span>
+              <h3 class="proj-title" data-en="Empirical Research, Clinical ML & Habercan" data-tr="Ampirik İstatistik, Klinik ML ve Habercan">Empirical Research, Clinical ML &amp; Habercan</h3>
+              <ul class="proj-bullets">
+                <li data-en="Analyzed 128 athletes (N=64 disabled, N=64 non-disabled) on motivation and psychosocial factors in Python using Mann-Whitney U and independent t-tests."
+                    data-tr="128 sporcuda (N=64 engelli, N=64 engelsiz) mesleki denge ve motivasyonu Python ile Mann-Whitney U ve bağımsız örneklem t-testleriyle analiz ettim.">
+                  Analyzed 128 athletes (N=64 disabled, N=64 non-disabled) on motivation and psychosocial factors in Python using Mann-Whitney U and independent t-tests.
+                </li>
+                <li data-en="Performed multivariate clinical EDA with pandas & seaborn and trained validated scikit-learn classifiers for heart disease prediction."
+                    data-tr="Sağlık verisinde pandas ve seaborn ile kapsamlı EDA yapıp scikit-learn ile doğrulanmış kalp hastalığı tahmin modelleri geliştirdim.">
+                  Performed multivariate clinical EDA with pandas &amp; seaborn and trained validated scikit-learn classifiers for heart disease prediction.
+                </li>
+                <li data-en="Built Habercan—a private Google Apps Script & Telegram API bot automating daily curated digests of tech, AI, economy updates, and listings."
+                    data-tr="Google Apps Script ve Telegram API ile teknoloji, yapay zeka, ekonomi ve güncel ilanları otomatik derleyip günlük özetleyen özel Habercan botunu geliştirdim.">
+                  Built Habercan—a private Google Apps Script &amp; Telegram API bot automating daily curated digests of tech, AI, economy updates, and listings.
+                </li>
+              </ul>
+              <p class="proj-stack">Python, pandas, seaborn, scikit-learn, Google Apps Script, Telegram API</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Away from the screen (Dedicated Secular Saudi Arabia Travel Notebook) -->
+      <section class="section" id="travel" aria-labelledby="travel-title">
+        <div class="sec-head">
+          <h2 id="travel-title" class="sec-title" data-en="Away from the screen" data-tr="Ekranın dışında">Away from the screen</h2>
+          <blockquote class="editorial-quote"
+                      data-en="There is an old Turkish saying asking who knows more — the one who reads a lot or the one who travels a lot. If you ask me, you need both."
+                      data-tr="“Çok gezen mi bilir, çok okuyan mı?” diye sorarlar; bana kalırsa ikisini birlikte yapmak gerekiyor.">
+            There is an old Turkish saying asking who knows more — the one who reads a lot or the one who travels a lot. If you ask me, you need both.
+          </blockquote>
+          <p class="sec-intro"
+             data-en="Frames from my trip to Saudi Arabia — desert light, evening architecture, and walking through unfamiliar streets."
+             data-tr="Suudi Arabistan yolculuğumdan kareler — çöl ışığı, akşam mimarisi ve yeni şehirlerin sokaklarında yürürken yakaladıklarım.">
+            Frames from my trip to Saudi Arabia — desert light, evening architecture, and walking through unfamiliar streets.
+          </p>
+        </div>
+
+        <div class="gallery-four">
+          <figure class="photo-card" data-group="travel">
+            <div class="photo-frame is-port-34">
+              <img src="assets/photos/saudi-1.jpg" alt="Arabian Desert — Golden sand dunes" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
+              <div class="photo-slot"><span>SAUDI ARABIA · 01</span><small>assets/photos/saudi-1.jpg</small></div>
+            </div>
+          </figure>
+
+          <figure class="photo-card" data-group="travel">
+            <div class="photo-frame is-port-34">
+              <img src="assets/photos/saudi-4.jpg" alt="Arabian Desert — Quad biking across the dunes" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
+              <div class="photo-slot"><span>SAUDI ARABIA · 02</span><small>assets/photos/saudi-4.jpg</small></div>
+            </div>
+          </figure>
+
+          <figure class="photo-card" data-group="travel">
+            <div class="photo-frame is-port-34">
+              <img src="assets/photos/saudi-2.jpg" alt="Saudi Arabia — Evening lights and promenade" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
+              <div class="photo-slot"><span>SAUDI ARABIA · 03</span><small>assets/photos/saudi-2.jpg</small></div>
+            </div>
+          </figure>
+
+          <figure class="photo-card" data-group="travel">
+            <div class="photo-frame is-port-34">
+              <img src="assets/photos/saudi-3.jpg" alt="Saudi Arabia — Daytime street and sandstone architecture" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
+              <div class="photo-slot"><span>SAUDI ARABIA · 04</span><small>assets/photos/saudi-3.jpg</small></div>
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Dedicated Hatay Corner (Elden Ele Kitap — TOG) -->
+      <section class="section" id="hatay" aria-labelledby="hatay-title">
+        <div class="hatay-corner">
+          <div class="hatay-head">
+            <span class="hatay-kicker" data-en="FIELDWORK · HATAY · MAY 16–20, 2026" data-tr="SAHA GÖNÜLLÜLÜĞÜ · HATAY · 16–20 MAYIS 2026">FIELDWORK · HATAY · MAY 16–20, 2026</span>
+            <h2 id="hatay-title" class="sec-title" data-en="Hatay — Elden Ele Kitap" data-tr="Hatay — Elden Ele Kitap">Hatay — Elden Ele Kitap</h2>
+            <p class="hatay-story"
+               data-en="In May 2026, I spent five days on the ground in Hatay with Marmara TOG and Uludağ TOG as part of the Elden Ele Kitap campaign. Organizing workshops, reading circles, and games with children affected by the earthquake taught me more about teamwork, patience, and showing up than any classroom could."
+               data-tr="Mayıs 2026'da Marmara TOG ve Uludağ TOG koordinasyonundaki Elden Ele Kitap atağıyla beş gün boyunca Hatay'daydım. Depremden etkilenen çocuklarla sahada atölyeler, okuma saatleri ve oyunlar koordine etmek; ekip çalışması, sabır ve sorumluluk konusunda bana herhangi bir sınıftan çok daha fazlasını öğretti.">
+              In May 2026, I spent five days on the ground in Hatay with Marmara TOG and Uludağ TOG as part of the Elden Ele Kitap campaign. Organizing workshops, reading circles, and games with children affected by the earthquake taught me more about teamwork, patience, and showing up than any classroom could.
+            </p>
+          </div>
+
+          <div class="gallery-landscape is-hatay">
+            <figure class="photo-card" data-group="hatay">
+              <div class="photo-frame is-card">
+                <img class="img-top" src="assets/photos/hatay-1.jpg" alt="Ahmet Faruk Yakan — Elden Ele Kitap Hatay volunteer badge" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
+                <div class="photo-slot"><span>HATAY · 01</span><small>assets/photos/hatay-1.jpg</small></div>
+              </div>
+            </figure>
+
+            <figure class="photo-card" data-group="hatay">
+              <div class="photo-frame is-card">
+                <img src="assets/photos/hatay-2.jpg" alt="Marmara TOG and Uludağ TOG volunteer team in Hatay" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
+                <div class="photo-slot"><span>HATAY · 02</span><small>assets/photos/hatay-2.jpg</small></div>
+              </div>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Also (Experience, Education, Certificates, Campus Summits, Languages & Tools) -->
+      <section class="section" id="also" aria-labelledby="also-title">
+        <div class="sec-head">
+          <h2 id="also-title" class="sec-title" data-en="Also" data-tr="Ayrıca">Also</h2>
+        </div>
+
+        <div class="also-two-col">
+          <div>
+            <h3 class="also-label" data-en="Experience & Community" data-tr="Deneyim ve Topluluk">Experience &amp; Community</h3>
+            <div class="also-list">
+              <div class="also-card">
+                <div class="ac-top">
+                  <strong data-en="Marmara University IT Department" data-tr="Marmara Üniversitesi Bilgi İşlem">Marmara University IT Department</strong>
+                  <span>May 2026 – <span data-en="Present" data-tr="Devam">Present</span></span>
+                </div>
+                <p data-en="Part-Time IT Technical Support — hardware troubleshooting, VLANs, switch port/MAC mapping, and Active Directory."
+                   data-tr="Yarı Zamanlı IT Teknik Destek — donanım arızaları, ağ/VLAN yapılandırması, switch port/MAC kaydı ve Active Directory.">
+                  Part-Time IT Technical Support — hardware troubleshooting, VLANs, switch port/MAC mapping, and Active Directory.
+                </p>
+              </div>
+
+              <div class="also-card">
+                <div class="ac-top">
+                  <strong data-en="Kartal District Governorship Study Center" data-tr="Kartal Kaymakamlığı Ödev Evi">Kartal District Governorship Study Center</strong>
+                  <span data-en="Sep 2025 – Jan 2026" data-tr="Eyl 2025 – Oca 2026">Sep 2025 – Jan 2026</span>
+                </div>
+                <p data-en="Math Instructor & Student Advisor — mathematics teaching, academic mentoring, leadership & coordination."
+                   data-tr="Matematik Eğitmeni & Öğrenci Danışmanı — matematik dersleri, danışmanlık, liderlik ve koordinasyon.">
+                  Math Instructor &amp; Student Advisor — mathematics teaching, academic mentoring, leadership &amp; coordination.
+                </p>
+              </div>
+
+              <div class="also-card">
+                <div class="ac-top">
+                  <strong>IEEE Marmara · Marmara TOG · MAUSTATS</strong>
+                  <span data-en="Active / Oct–Dec 2024" data-tr="Aktif / Eki–Ara 2024">Active / Oct–Dec 2024</span>
+                </div>
+                <p data-en="Active in IEEE Marmara (FuturistiCS) & Marmara TOG (Hatay Elden Ele Kitap); former MAUSTATS Board Member (Oct–Dec 2024, VBİZ'25). HR Support at Ajans Zero (May–Jul 2023)."
+                   data-tr="IEEE Marmara (FuturistiCS) ve Marmara TOG (Hatay Elden Ele Kitap) aktif üye; MAUSTATS eski YK üyesi (Eki–Ara 2024, VBİZ'25). Ajans Zero İK Destek (May–Tem 2023).">
+                  Active in IEEE Marmara (FuturistiCS) &amp; Marmara TOG (Hatay Elden Ele Kitap); former MAUSTATS Board Member (Oct–Dec 2024, VBİZ'25). HR Support at Ajans Zero (May–Jul 2023).
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="also-label" data-en="Education & Certificates" data-tr="Eğitim ve Sertifikalar">Education &amp; Certificates</h3>
+            <div class="also-list">
+              <div class="also-card">
+                <div class="ac-top">
+                  <strong data-en="Marmara University" data-tr="Marmara Üniversitesi">Marmara University</strong>
+                  <span data-en="Sep 2024 – Present" data-tr="Eyl 2024 – Devam">Sep 2024 – Present</span>
+                </div>
+                <p data-en="B.Sc. Statistics (3rd Year). Transferred from Mimar Sinan Fine Arts University Statistics (Sep 2023 – Jul 2024, GPA: 3.10 / 4.00)."
+                   data-tr="İstatistik Lisans (3. Sınıf). Mimar Sinan Güzel Sanatlar Üniversitesi İstatistik bölümünden (Eyl 2023 – Tem 2024, GNO: 3.10 / 4.00) yatay geçiş.">
+                  B.Sc. Statistics (3rd Year). Transferred from Mimar Sinan Fine Arts University Statistics (Sep 2023 – Jul 2024, GPA: 3.10 / 4.00).
+                </p>
+              </div>
+
+              <div class="also-card">
+                <div class="ac-top">
+                  <strong>DataCamp</strong>
+                  <span data-en="Feb 2024" data-tr="Şub 2024">Feb 2024</span>
+                </div>
+                <p>Introduction to Python · Data Analyst with Python · Python Pandas</p>
+              </div>
+
+              <div class="also-card">
+                <div class="ac-top">
+                  <strong data-en="SHGM Commercial Drone Pilot & Bilişim Vadisi" data-tr="SHGM Ticari Drone Pilotluğu & Bilişim Vadisi">SHGM Commercial Drone Pilot &amp; Bilişim Vadisi</strong>
+                  <span>2026</span>
+                </div>
+                <p data-en="Certified Commercial Drone Pilot Training (Sapmaz Aviation), Bilişim Vadisi Hackathon & TOG Certificate."
+                   data-tr="SHGM Onaylı Ticari Drone Pilotluğu Eğitimi (Sapmaz Havacılık), Bilişim Vadisi Hackathon ve TOG Sertifikası.">
+                  Certified Commercial Drone Pilot Training (Sapmaz Aviation), Bilişim Vadisi Hackathon &amp; TOG Certificate.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Compact Campus & Summits Photo Strip -->
+        <div class="summits-strip">
+          <h3 class="also-label" data-en="Campus & Summits" data-tr="Kampüs ve Zirveler">Campus &amp; Summits</h3>
+          <div class="gallery-landscape is-compact">
+            <figure class="photo-card" data-group="summits">
+              <div class="photo-frame is-card">
+                <img src="assets/photos/summit-1.jpg" alt="IEEE Marmara FuturistiCS Summit team" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
+                <div class="photo-slot"><span>IEEE MARMARA · 01</span><small>assets/photos/summit-1.jpg</small></div>
+              </div>
+            </figure>
+
+            <figure class="photo-card" data-group="summits">
+              <div class="photo-frame is-card">
+                <img src="assets/photos/summit-2.jpg" alt="IEEE Marmara stage plaque presentation" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
+                <div class="photo-slot"><span>SUMMIT · 02</span><small>assets/photos/summit-2.jpg</small></div>
+              </div>
+            </figure>
+          </div>
+        </div>
+
+        <div class="also-footer-row">
+          <div>
+            <h3 class="also-label" data-en="Languages" data-tr="Yabancı Dil">Languages</h3>
+            <p class="also-plain" data-en="Turkish (Native), English (A2–B1)" data-tr="Türkçe (Ana Dil), İngilizce (A2–B1)">Turkish (Native), English (A2–B1)</p>
+          </div>
+          <div>
+            <h3 class="also-label" data-en="Tools I use most" data-tr="En sık kullandığım araçlar">Tools I use most</h3>
+            <p class="also-plain">Python, PyTorch, Hugging Face, pandas, scikit-learn, SQL, R, C++, Three.js, TensorFlow.js, MediaPipe, Git</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Warm Minimal Footer -->
+    <footer class="footer" role="contentinfo">
+      <p class="footer-note"
+         data-en="Thanks for stopping by. Always happy to hear from you."
+         data-tr="Uğradığınız için teşekkürler. Her zaman yazabilirsiniz.">
+        Thanks for stopping by. Always happy to hear from you.
+      </p>
+      <div class="footer-pills">
+        <a class="pill pill-outline" href="https://github.com/Ahmetyakan43" target="_blank" rel="noopener">GitHub</a>
+        <a class="pill pill-outline" href="https://www.kaggle.com/ahmetyakan" target="_blank" rel="noopener">Kaggle</a>
+        <a class="pill pill-outline" id="footerCvLink" href="assets/Ahmet_Faruk_Yakan_CV_EN.pdf" target="_blank" rel="noopener" data-en="Resume (PDF)" data-tr="Özgeçmiş (PDF)">Resume (PDF)</a>
+        <button type="button" class="pill pill-outline copy-btn" data-email="hisareviahmet@gmail.com">hisareviahmet@gmail.com</button>
+        <button type="button" class="pill pill-outline copy-btn" data-email="yakan24@itu.edu.tr">yakan24@itu.edu.tr</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Toast & Lightbox -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous">‹</button>
+    <img src="" alt="" id="lightboxImg">
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next">›</button>
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
