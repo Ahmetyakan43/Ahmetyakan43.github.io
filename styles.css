@@ -342,20 +342,20 @@ html[data-theme="dark"] .pill-solid {
 
 /* Compact "Now" Status Strip */
 .now-strip {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
-  padding: 22px 26px;
+  display: flex;
+  align-items: center;
+  padding: 15px 22px;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
+  border-radius: var(--radius-md);
   margin-bottom: 12px;
 }
 
 .now-item {
   display: flex;
-  flex-direction: column;
-  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
 }
 
 .now-label {
