@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=6">
   <script>
     (function () {
       var saved = localStorage.getItem('afy_editorial_theme');
@@ -395,6 +395,62 @@
                 </li>
               </ul>
               <p class="proj-stack">Python, pandas, seaborn, scikit-learn, Google Apps Script, Telegram API</p>
+              <div class="proj-links">
+                <button type="button" class="drawer-trigger" data-drawer-target="demo-stats" aria-expanded="false">
+                  <span data-en="Try normal distribution simulator" data-tr="Normal dağılım simülatörünü dene">Try normal distribution simulator</span>
+                  <span class="trigger-arrow" aria-hidden="true">↓</span>
+                </button>
+              </div>
+
+              <!-- Collapsible Mini Demo: Interactive Normal Distribution Simulator -->
+              <div class="demo-drawer" id="demo-stats" hidden>
+                <div class="demo-head">
+                  <span class="demo-kicker" data-en="INTERACTIVE GAUSSIAN SIMULATOR" data-tr="İNTERAKTİF NORMAL DAĞILIM SİMÜLATÖRÜ">INTERACTIVE GAUSSIAN SIMULATOR</span>
+                  <div class="demo-presets">
+                    <button type="button" class="preset-chip" data-stat-preset="0,1" data-en="Standard N(0,1)" data-tr="Standart N(0,1)">Standard N(0,1)</button>
+                    <button type="button" class="preset-chip" data-stat-preset="0.5,0.6" data-en="Narrow" data-tr="Dar">Narrow</button>
+                    <button type="button" class="preset-chip" data-stat-preset="-0.5,1.8" data-en="Wide" data-tr="Geniş">Wide</button>
+                  </div>
+                </div>
+
+                <div class="stat-svg-wrap">
+                  <svg id="statSvg" viewBox="0 0 360 130" role="img" aria-label="Normal distribution curve">
+                    <line x1="16" y1="108" x2="344" y2="108" class="stat-axis"></line>
+                    <path id="statBand" class="stat-band" d=""></path>
+                    <path id="statCurve" class="stat-curve" d=""></path>
+                    <line id="statMeanLine" x1="180" y1="14" x2="180" y2="108" class="stat-mean"></line>
+                    <text x="16" y="124" class="stat-tick">-5</text>
+                    <text x="180" y="124" text-anchor="middle" class="stat-tick">0</text>
+                    <text x="344" y="124" text-anchor="end" class="stat-tick">+5</text>
+                  </svg>
+                </div>
+
+                <div class="stat-controls">
+                  <label class="stat-slider-row">
+                    <span>μ (<span data-en="Mean" data-tr="Ortalama">Mean</span>): <strong id="statMuVal">0.0</strong></span>
+                    <input type="range" id="statMu" class="demo-slider" min="-25" max="25" value="0" aria-label="Mean mu">
+                  </label>
+                  <label class="stat-slider-row">
+                    <span>σ (<span data-en="Std Dev" data-tr="Std. Sapma">Std Dev</span>): <strong id="statSigmaVal">1.0</strong></span>
+                    <input type="range" id="statSigma" class="demo-slider" min="5" max="25" value="10" aria-label="Standard deviation sigma">
+                  </label>
+                </div>
+
+                <div class="fraud-metrics">
+                  <div class="fm-box">
+                    <span data-en="Peak f(μ)" data-tr="Tepe f(μ)">Peak f(μ)</span>
+                    <strong id="statPeak">0.40</strong>
+                  </div>
+                  <div class="fm-box">
+                    <span>68% (±1σ)</span>
+                    <strong id="statBand68">[-1.0, 1.0]</strong>
+                  </div>
+                  <div class="fm-box">
+                    <span>95% (±2σ)</span>
+                    <strong id="statBand95">[-2.0, 2.0]</strong>
+                  </div>
+                </div>
+              </div>
             </div>
           </article>
         </div>
@@ -430,6 +486,7 @@
               <div class="sc-foot">
                 <span class="sc-tags">JavaScript, PDF.js, Turkish NLP, SM-2, PWA, Android APK</span>
                 <div class="sc-links">
+                  <button type="button" class="sc-detail-btn" data-project-detail="kacirmaz" data-en="Details" data-tr="Detayları gör">Details</button>
                   <a href="https://ahmetyakan43.github.io/kacirmaz/" target="_blank" rel="noopener" data-en="Live demo ↗" data-tr="Canlı dene ↗">Live demo ↗</a>
                   <a href="https://github.com/Ahmetyakan43/kacirmaz" target="_blank" rel="noopener">GitHub</a>
                 </div>
@@ -448,6 +505,7 @@
               <div class="sc-foot">
                 <span class="sc-tags">JavaScript, HTML/CSS, QR Generator, PWA, Node Build</span>
                 <div class="sc-links">
+                  <button type="button" class="sc-detail-btn" data-project-detail="vitrin" data-en="Details" data-tr="Detayları gör">Details</button>
                   <a href="https://ahmetyakan43.github.io/vitrin/" target="_blank" rel="noopener" data-en="Live demo ↗" data-tr="Canlı dene ↗">Live demo ↗</a>
                   <a href="https://github.com/Ahmetyakan43/vitrin" target="_blank" rel="noopener">GitHub</a>
                 </div>
@@ -466,6 +524,7 @@
               <div class="sc-foot">
                 <span class="sc-tags">HTML5 Canvas, JavaScript, Web Audio, PWA</span>
                 <div class="sc-links">
+                  <button type="button" class="sc-detail-btn" data-project-detail="neon-abyss" data-en="Details" data-tr="Detayları gör">Details</button>
                   <a href="https://ahmetyakan43.github.io/neon-abyss/" target="_blank" rel="noopener" data-en="Live demo ↗" data-tr="Canlı dene ↗">Live demo ↗</a>
                   <a href="https://github.com/Ahmetyakan43/neon-abyss" target="_blank" rel="noopener">GitHub</a>
                 </div>
@@ -484,6 +543,7 @@
               <div class="sc-foot">
                 <span class="sc-tags">JavaScript, HTML/CSS, Capacitor, PWA, Python Build</span>
                 <div class="sc-links">
+                  <button type="button" class="sc-detail-btn" data-project-detail="prizma-blok" data-en="Details" data-tr="Detayları gör">Details</button>
                   <a href="https://ahmetyakan43.github.io/prizma-blok/" target="_blank" rel="noopener" data-en="Live demo ↗" data-tr="Canlı dene ↗">Live demo ↗</a>
                   <a href="https://github.com/Ahmetyakan43/prizma-blok" target="_blank" rel="noopener">GitHub</a>
                 </div>
@@ -705,6 +765,39 @@
   <!-- Quiet Back-to-Top Button -->
   <button type="button" class="back-top" id="backTop" aria-label="Back to top" hidden>↑</button>
 
+  <!-- Project Detail Modal -->
+  <div class="detail-modal" id="detailModal" hidden role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+    <div class="detail-modal-card">
+      <button type="button" class="detail-modal-close" id="detailModalClose" aria-label="Close">×</button>
+      <div class="sc-top">
+        <span class="sc-badge" id="dmBadge"></span>
+        <span class="sc-metric" id="dmMetric"></span>
+      </div>
+      <h3 class="dm-title" id="detailModalTitle"></h3>
+      <p class="dm-summary" id="dmSummary"></p>
+
+      <div class="dm-sections">
+        <div class="dm-block">
+          <h4 data-en="Problem & Context" data-tr="Problem ve Bağlam">Problem &amp; Context</h4>
+          <p id="dmProblem"></p>
+        </div>
+        <div class="dm-block">
+          <h4 data-en="Approach & Architecture" data-tr="Yaklaşım ve Mimari">Approach &amp; Architecture</h4>
+          <p id="dmApproach"></p>
+        </div>
+        <div class="dm-block">
+          <h4 data-en="Key Technical Outputs" data-tr="Öne Çıkan Teknik Çıktılar">Key Technical Outputs</h4>
+          <ul id="dmBullets"></ul>
+        </div>
+      </div>
+
+      <div class="dm-footer">
+        <span class="sc-tags" id="dmStack"></span>
+        <div class="dm-actions" id="dmLinks"></div>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast & Lightbox -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
@@ -716,6 +809,6 @@
     <p class="lightbox-caption" id="lightboxCaption"></p>
   </div>
 
-  <script src="script.js?v=4"></script>
+  <script src="script.js?v=6"></script>
 </body>
 </html>
