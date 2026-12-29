@@ -451,6 +451,66 @@ html[data-theme="dark"] .pill-solid {
   gap: 20px;
 }
 
+.editorial-frame.is-media {
+  padding: 0;
+  gap: 0;
+  overflow: hidden;
+  min-height: 0;
+}
+
+.proj-media-btn {
+  display: block;
+  width: 100%;
+  border: none;
+  padding: 0;
+  background: var(--surface-alt);
+  cursor: zoom-in;
+  overflow: hidden;
+}
+
+.proj-media-btn img {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.proj-media-btn:hover img {
+  transform: scale(1.03);
+}
+
+.ef-body {
+  padding: 20px 24px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.proof-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.83rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
+}
+
+.proof-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
 .editorial-frame.is-hud {
   background: #141b1e;
   color: #edf4f6;

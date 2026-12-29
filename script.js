@@ -637,6 +637,22 @@
     });
   });
 
+  // Direct Lightbox triggers for project proof screenshots / banners
+  document.querySelectorAll('[data-lb-src]').forEach((trigger) => {
+    trigger.addEventListener('click', () => {
+      if (!lightbox || !lightboxImg) return;
+      galleryCards = [];
+      lightboxImg.src = trigger.getAttribute('data-lb-src') || '';
+      const capAttr = currentLang === 'tr' ? 'data-lb-cap-tr' : 'data-lb-cap-en';
+      const cap = trigger.getAttribute(capAttr) || trigger.getAttribute('data-lb-cap-en') || '';
+      lightboxImg.alt = cap;
+      if (lightboxCaption) lightboxCaption.textContent = cap;
+      if (lightboxPrev) lightboxPrev.style.display = 'none';
+      if (lightboxNext) lightboxNext.style.display = 'none';
+      lightbox.hidden = false;
+    });
+  });
+
   function closeLightbox() { if (lightbox) lightbox.hidden = true; }
   if (lightboxPrev) lightboxPrev.addEventListener('click', () => renderLightbox(idx - 1));
   if (lightboxNext) lightboxNext.addEventListener('click', () => renderLightbox(idx + 1));

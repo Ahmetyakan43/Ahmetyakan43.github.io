@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="styles.css?v=8">
   <script>
     (function () {
       var saved = localStorage.getItem('afy_editorial_theme');
@@ -135,22 +135,26 @@
         </div>
 
         <div class="projects-stack">
-          <!-- Project 1: TEKNOFEST Hepsiburada NLP + Live Turkish Address Normalizer Drawer -->
+          <!-- Project 1: TEKNOFEST Hepsiburada NLP + Official Kaggle Banner & Leaderboard Proof -->
           <article class="proj-row reveal">
             <div class="proj-visual">
-              <div class="editorial-frame">
-                <div class="ef-top">
-                  <span>KAGGLE · AUG 2025</span>
-                  <strong>0.67787</strong>
-                </div>
-                <div class="ef-center">
-                  <div class="ef-big">20 / 255</div>
+              <div class="editorial-frame is-media">
+                <button type="button" class="proj-media-btn" data-lb-src="assets/photos/hepsiburada-banner.jpg" data-lb-cap-en="TEKNOFEST 2025 Hepsiburada AI-Supported Address Resolution Hackathon" data-lb-cap-tr="TEKNOFEST 2025 Hepsiburada Yapay Zekâ Destekli Adres Çözümleme Hackathonu" aria-label="View hackathon banner">
+                  <img src="assets/photos/hepsiburada-banner.jpg" alt="AI-Supported Address Resolution Hackathon banner">
+                </button>
+                <div class="ef-body">
+                  <div class="ef-top">
+                    <span>KAGGLE · AUG 2025</span>
+                    <strong>20 / 255 · 0.67787</strong>
+                  </div>
                   <p class="ef-sub">XLM-RoBERTa · LoRA · PyTorch · Hugging Face</p>
-                </div>
-                <div class="ef-steps">
-                  <span>Regex Cleaning</span>
-                  <span>Data Augmentation</span>
-                  <span>Gradient Accumulation</span>
+                  <button type="button" class="proof-btn"
+                          data-lb-src="assets/photos/hepsiburada-leaderboard.png"
+                          data-lb-cap-en="Kaggle Private Leaderboard — #20 Kozmonotlar (Score: 0.67787)"
+                          data-lb-cap-tr="Kaggle Özel Liderlik Tablosu — #20 Kozmonotlar (Skor: 0.67787)">
+                    <span data-en="View Kaggle leaderboard (#20 Kozmonotlar)" data-tr="Kaggle liderlik tablosunu gör (#20 Kozmonotlar)">View Kaggle leaderboard (#20 Kozmonotlar)</span>
+                    <span aria-hidden="true">↗</span>
+                  </button>
                 </div>
               </div>
             </div>
@@ -795,6 +799,6 @@
     <p class="lightbox-caption" id="lightboxCaption"></p>
   </div>
 
-  <script src="script.js?v=7"></script>
+  <script src="script.js?v=8"></script>
 </body>
 </html>
