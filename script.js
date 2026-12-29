@@ -18,7 +18,7 @@
     {
       id: 'kacirmaz',
       category: 'tools',
-      featured: true,
+      featured: false,
       badge: { en: 'Offline PWA · Turkish NLP', tr: 'Çevrimdışı PWA · Türkçe NLP' },
       metric: { en: 'Zero-server · Automated Eval Suite', tr: 'Sunucusuz · Test & Ölçüm Paketi' },
       title: { en: 'Kaçırmaz — Exam Summary & Audit Engine', tr: 'Kaçırmaz — Sınav Özeti ve Denetim Uygulaması' },
@@ -44,21 +44,6 @@
       stack: 'JavaScript, HTML/CSS, QR Generator, PWA, Node Build',
       demoUrl: 'https://ahmetyakan43.github.io/vitrin/',
       repoUrl: 'https://github.com/Ahmetyakan43/vitrin'
-    },
-    {
-      id: 'kutahya-ejderha',
-      category: 'games',
-      featured: false,
-      badge: { en: '3D WebGL · Real Geospatial Data', tr: '3B WebGL · Gerçek Harita Verisi' },
-      metric: { en: 'OpenStreetMap · Kütahya Terrain', tr: 'OpenStreetMap · Kütahya Arazisi' },
-      title: { en: 'Kütahya Ejderhası — 3D City Flight Game', tr: 'Kütahya Ejderhası — 3B Şehir Uçuş Oyunu' },
-      desc: {
-        en: '3D dragon flight game built in Three.js over real OpenStreetMap roads, terrain, and landmarks of Kütahya city center—flying a tile-patterned dragon across Kütahya Castle, Clock Tower, and Porsuk River.',
-        tr: 'Kütahya şehir merkezinin gerçek OpenStreetMap harita, arazi ve simge yapı verileri (Kütahya Kalesi, Saat Kulesi, Porsuk Çayı) üzerine Three.js ile kurulmuş 3 boyutlu ejderha uçuş oyunu.'
-      },
-      stack: 'Three.js, WebGL, JavaScript, OSM/GeoJSON, Python Build',
-      demoUrl: 'https://ahmetyakan43.github.io/kutahya-ejderha/',
-      repoUrl: 'https://github.com/Ahmetyakan43/kutahya-ejderha'
     },
     {
       id: 'neon-abyss',
