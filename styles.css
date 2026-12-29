@@ -798,6 +798,168 @@ html[data-theme="dark"] .pill-solid {
   align-items: center;
 }
 
+/* More Shipped Apps & Games Subsection */
+.shipped-block {
+  margin-top: 72px;
+  padding-top: 52px;
+  border-top: 1px solid var(--border);
+}
+
+.shipped-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.shipped-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(1.45rem, 2.3vw, 1.85rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin-bottom: 6px;
+}
+
+.shipped-sub {
+  font-size: 0.94rem;
+  color: var(--ink-muted);
+  max-width: 560px;
+}
+
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-pill {
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--ink-muted);
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.filter-pill:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.filter-pill.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .filter-pill.is-active {
+  color: #0b1619;
+}
+
+.shipped-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.shipped-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.shipped-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+}
+
+.shipped-card.is-featured {
+  grid-column: span 2;
+}
+
+.sc-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.sc-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+}
+
+.sc-metric {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+}
+
+.sc-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.26rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  margin-bottom: 8px;
+}
+
+.sc-desc {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--ink-muted);
+}
+
+.sc-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.sc-tags {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+}
+
+.sc-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.sc-links a {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.sc-links a:hover {
+  text-decoration: underline;
+}
+
 /* Away from the screen — Travel & Dedicated Hatay Corner */
 .gallery-landscape {
   display: grid;
@@ -1175,6 +1337,14 @@ html[data-theme="dark"] .pill-solid {
   .arch-arrow {
     display: none;
   }
+
+  .shipped-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .shipped-card.is-featured {
+    grid-column: span 1;
+  }
 }
 
 @media (max-width: 600px) {
@@ -1189,8 +1359,35 @@ html[data-theme="dark"] .pill-solid {
   .gallery-landscape {
     grid-template-columns: 1fr;
   }
+}
 
-  .arch-arrow {
-    display: none;
+/* Print-Friendly Styles */
+@media print {
+  .reading-progress,
+  .top-controls,
+  .quiet-nav,
+  .drawer-trigger,
+  .demo-drawer,
+  .filter-pills,
+  .back-top,
+  .toast,
+  .lightbox {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .shipped-card,
+  .also-card,
+  .proj-row {
+    break-inside: avoid;
   }
 }
