@@ -3,22 +3,72 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ahmet Faruk Yakan</title>
-  <meta name="description" content="Ahmet Faruk Yakan — Statistics student at Marmara University building practical Data Science, NLP, and automation projects.">
+  <title>Ahmet Faruk Yakan — Data Science, NLP &amp; MLOps</title>
+  <meta name="description" content="Ahmet Faruk Yakan — Statistics student at Marmara University building practical Data Science, NLP, fraud detection, and automation projects.">
+  <link rel="canonical" href="https://ahmetyakan43.github.io/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta name="theme-color" content="#F5F2EC">
+
+  <!-- Open Graph & Social Link Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ahmetyakan43.github.io/">
+  <meta property="og:title" content="Ahmet Faruk Yakan — Data Science, NLP & MLOps">
+  <meta property="og:description" content="Statistics student at Marmara University · TEKNOFEST 2025 Hepsiburada NLP Top 20/255 · Practical ML, NLP, and automation projects.">
+  <meta property="og:image" content="https://ahmetyakan43.github.io/assets/photos/hero.jpg">
+  <meta property="og:image:alt" content="Ahmet Faruk Yakan portrait">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ahmet Faruk Yakan — Data Science, NLP & MLOps">
+  <meta name="twitter:description" content="Statistics student at Marmara University · TEKNOFEST 2025 Hepsiburada NLP Top 20/255 · Practical ML, NLP, and automation projects.">
+  <meta name="twitter:image" content="https://ahmetyakan43.github.io/assets/photos/hero.jpg">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var saved = localStorage.getItem('afy_editorial_theme');
+      if (saved === 'dark' || saved === 'light') {
+        document.documentElement.setAttribute('data-theme', saved);
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
 </head>
 <body>
+  <!-- Subtle Top Reading Progress Line -->
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
   <div class="page-wrap">
-    <!-- Whisper-Quiet Top Line (No Bulky Navbar) -->
+    <!-- Whisper-Quiet Top Line -->
     <div class="top-meta">
       <span class="location-line" data-en="Istanbul / Şişli, Turkey" data-tr="İstanbul / Şişli, Türkiye">Istanbul / Şişli, Turkey</span>
-      <div class="lang-links" role="group" aria-label="Language switch">
-        <button type="button" class="lang-link is-active" data-lang-btn="en" aria-pressed="true">EN</button>
-        <span class="lang-sep">/</span>
-        <button type="button" class="lang-link" data-lang-btn="tr" aria-pressed="false">TR</button>
+
+      <nav class="quiet-nav" aria-label="Page sections">
+        <a href="#projects" data-en="Projects" data-tr="Projeler">Projects</a>
+        <a href="#travel" data-en="Travel" data-tr="Gezi">Travel</a>
+        <a href="#hatay">Hatay</a>
+        <a href="#also" data-en="Also" data-tr="Ayrıca">Also</a>
+      </nav>
+
+      <div class="top-controls">
+        <div class="lang-links" role="group" aria-label="Language switch">
+          <button type="button" class="lang-link is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+          <span class="lang-sep">/</span>
+          <button type="button" class="lang-link" data-lang-btn="tr" aria-pressed="false">TR</button>
+        </div>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle color theme" title="Toggle light/dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
       </div>
     </div>
 
@@ -61,10 +111,35 @@
       </figure>
     </header>
 
+    <!-- Compact "Now" Current Status Strip -->
+    <section class="now-strip" aria-label="Current status">
+      <div class="now-item">
+        <span class="now-label"><span class="now-dot" aria-hidden="true"></span><span data-en="Now" data-tr="Şu an">Now</span></span>
+        <p data-en="3rd-year Statistics @ Marmara University · Part-time IT Support @ Marmara IT Dept"
+           data-tr="Marmara Üniversitesi İstatistik 3. sınıf · Marmara Bilgi İşlem yarı zamanlı IT destek">
+          3rd-year Statistics @ Marmara University · Part-time IT Support @ Marmara IT Dept
+        </p>
+      </div>
+      <div class="now-item">
+        <span class="now-label" data-en="Focus" data-tr="Odak">Focus</span>
+        <p data-en="Applied NLP (Turkish fine-tuning), imbalanced-data risk modeling, and practical MLOps"
+           data-tr="Uygulamalı NLP (Türkçe fine-tuning), dengesiz veri risk modellemesi ve pratik MLOps">
+          Applied NLP (Turkish fine-tuning), imbalanced-data risk modeling, and practical MLOps
+        </p>
+      </div>
+      <div class="now-item">
+        <span class="now-label" data-en="Open to" data-tr="Açık olduğum roller">Open to</span>
+        <p data-en="Data Science, Applied AI / NLP or MLOps internships (Istanbul / Hybrid / Remote)"
+           data-tr="Veri Bilimi, Uygulamalı Yapay Zeka / NLP veya MLOps stajları (İstanbul / Hibrit / Uzaktan)">
+          Data Science, Applied AI / NLP or MLOps internships (Istanbul / Hybrid / Remote)
+        </p>
+      </div>
+    </section>
+
     <main>
       <!-- Things I have built -->
       <section class="section" id="projects" aria-labelledby="projects-title">
-        <div class="sec-head">
+        <div class="sec-head reveal">
           <h2 id="projects-title" class="sec-title" data-en="Things I have built" data-tr="Geliştirdiğim projeler">Things I have built</h2>
           <p class="sec-intro"
              data-en="Selected work spanning a Turkish NLP competition, financial fraud detection, real-time browser AI, empirical statistics, and personal automation."
@@ -74,8 +149,8 @@
         </div>
 
         <div class="projects-stack">
-          <!-- Project 1 -->
-          <article class="proj-row">
+          <!-- Project 1: TEKNOFEST Hepsiburada NLP + Live Turkish Address Normalizer Drawer -->
+          <article class="proj-row reveal">
             <div class="proj-visual">
               <div class="editorial-frame">
                 <div class="ef-top">
@@ -115,12 +190,36 @@
               <div class="proj-links">
                 <a href="https://www.kaggle.com/ahmetyakan" target="_blank" rel="noopener" data-en="Kaggle profile" data-tr="Kaggle profili">Kaggle profile</a>
                 <a href="https://github.com/Ahmetyakan43" target="_blank" rel="noopener">GitHub</a>
+                <button type="button" class="drawer-trigger" data-drawer-target="demo-nlp" aria-expanded="false">
+                  <span data-en="Try live address normalizer" data-tr="Canlı adres ayrıştırıcıyı dene">Try live address normalizer</span>
+                  <span class="trigger-arrow" aria-hidden="true">↓</span>
+                </button>
+              </div>
+
+              <!-- Collapsible Mini Demo: Turkish Address Normalizer -->
+              <div class="demo-drawer" id="demo-nlp" hidden>
+                <div class="demo-head">
+                  <span class="demo-kicker" data-en="LIVE PREPROCESSING SANDBOX" data-tr="CANLI ÖN İŞLEME DEMOSU">LIVE PREPROCESSING SANDBOX</span>
+                  <div class="demo-presets">
+                    <button type="button" class="preset-chip" data-addr-preset="kadikoy caferaga mh. moda cd no:14 d:3 ist">Kadıköy</button>
+                    <button type="button" class="preset-chip" data-addr-preset="sisli merkez mh abide-i hurriyet cd. kat:2 daire 5 istanbul">Şişli</button>
+                    <button type="button" class="preset-chip" data-addr-preset="besiktas levent mah buyukdere cad. no 199 apt:B ist">Beşiktaş</button>
+                  </div>
+                </div>
+                <input type="text" id="nlpInput" class="demo-input" value="kadikoy caferaga mh. moda cd no:14 d:3 ist" aria-label="Raw Turkish address input">
+                <div class="demo-output">
+                  <div class="demo-out-row">
+                    <span data-en="Normalized" data-tr="Normalize">Normalized</span>
+                    <code id="nlpNormalized"></code>
+                  </div>
+                  <div class="demo-tags" id="nlpTokens"></div>
+                </div>
               </div>
             </div>
           </article>
 
-          <!-- Project 2 (Flipped) -->
-          <article class="proj-row is-flipped">
+          <!-- Project 2 (Flipped): DAC'24 Yapı Kredi Fraud Detection + Interactive Threshold Drawer -->
+          <article class="proj-row is-flipped reveal">
             <div class="proj-visual">
               <div class="editorial-frame">
                 <div class="ef-top">
@@ -157,11 +256,41 @@
                 </li>
               </ul>
               <p class="proj-stack">Python, pandas, NumPy, scikit-learn</p>
+              <div class="proj-links">
+                <button type="button" class="drawer-trigger" data-drawer-target="demo-fraud" aria-expanded="false">
+                  <span data-en="Explore precision / recall threshold" data-tr="Precision / Recall eşiğini incele">Explore precision / recall threshold</span>
+                  <span class="trigger-arrow" aria-hidden="true">↓</span>
+                </button>
+              </div>
+
+              <!-- Collapsible Mini Demo: Class Imbalance Decision Threshold -->
+              <div class="demo-drawer" id="demo-fraud" hidden>
+                <div class="demo-head">
+                  <span class="demo-kicker" data-en="CLASS IMBALANCE TRADEOFF (ILLUSTRATIVE)" data-tr="SINIF DENGESİZLİĞİ EŞİK SİMÜLATÖRÜ">CLASS IMBALANCE TRADEOFF (ILLUSTRATIVE)</span>
+                  <span class="threshold-val">τ = <strong id="fraudTauVal">0.55</strong></span>
+                </div>
+                <input type="range" id="fraudSlider" class="demo-slider" min="15" max="90" value="55" aria-label="Decision threshold">
+                <div class="fraud-metrics">
+                  <div class="fm-box">
+                    <span>Precision</span>
+                    <strong id="fraudPrecision">82%</strong>
+                  </div>
+                  <div class="fm-box">
+                    <span>Recall</span>
+                    <strong id="fraudRecall">79%</strong>
+                  </div>
+                  <div class="fm-box">
+                    <span data-en="False alarms" data-tr="Yanlış alarm">False alarms</span>
+                    <strong id="fraudFpr">1.4%</strong>
+                  </div>
+                </div>
+                <p class="demo-caption" id="fraudNote"></p>
+              </div>
             </div>
           </article>
 
-          <!-- Project 3 -->
-          <article class="proj-row">
+          <!-- Project 3: J.A.R.V.I.S. 3D Holographic HUD + System Architecture Drawer -->
+          <article class="proj-row reveal">
             <div class="proj-visual">
               <div class="editorial-frame is-hud">
                 <div class="ef-top">
@@ -200,12 +329,37 @@
               <p class="proj-stack">JavaScript, Three.js, MediaPipe Hands, TensorFlow.js, HTML/CSS</p>
               <div class="proj-links">
                 <a href="https://github.com/Ahmetyakan43" target="_blank" rel="noopener" data-en="Source on GitHub" data-tr="GitHub'da incele">Source on GitHub</a>
+                <button type="button" class="drawer-trigger" data-drawer-target="demo-jarvis" aria-expanded="false">
+                  <span data-en="System architecture" data-tr="Sistem mimarisi">System architecture</span>
+                  <span class="trigger-arrow" aria-hidden="true">↓</span>
+                </button>
+              </div>
+
+              <!-- Collapsible Architecture Diagram -->
+              <div class="demo-drawer" id="demo-jarvis" hidden>
+                <span class="demo-kicker" data-en="CLIENT-SIDE INFERENCE PIPELINE (ZERO BACKEND)" data-tr="TARAYICI İÇİ ÇIKARIM MİMARİSİ (SUNUCUSUZ)">CLIENT-SIDE INFERENCE PIPELINE (ZERO BACKEND)</span>
+                <div class="arch-flow">
+                  <div class="arch-node">
+                    <strong>01 · Input</strong>
+                    <span data-en="Webcam + Mic (tr-TR)" data-tr="Kamera + Mikrofon (tr-TR)">Webcam + Mic (tr-TR)</span>
+                  </div>
+                  <span class="arch-arrow" aria-hidden="true">→</span>
+                  <div class="arch-node">
+                    <strong>02 · Vision</strong>
+                    <span>MediaPipe (21 pts) + COCO-SSD</span>
+                  </div>
+                  <span class="arch-arrow" aria-hidden="true">→</span>
+                  <div class="arch-node">
+                    <strong>03 · Render</strong>
+                    <span data-en="Three.js 3D HUD + Speech" data-tr="Three.js 3B HUD + Ses">Three.js 3D HUD + Speech</span>
+                  </div>
+                </div>
               </div>
             </div>
           </article>
 
           <!-- Project 4 (Flipped: Empirical Study + Clinical ML + Habercan Private Bot) -->
-          <article class="proj-row is-flipped">
+          <article class="proj-row is-flipped reveal">
             <div class="proj-visual">
               <div class="editorial-frame">
                 <div class="ef-top">
@@ -248,12 +402,12 @@
 
       <!-- Away from the screen (Dedicated Secular Saudi Arabia Travel Notebook) -->
       <section class="section" id="travel" aria-labelledby="travel-title">
-        <div class="sec-head">
+        <div class="sec-head reveal">
           <h2 id="travel-title" class="sec-title" data-en="Away from the screen" data-tr="Ekranın dışında">Away from the screen</h2>
           <blockquote class="editorial-quote"
-                      data-en="There is an old Turkish saying asking who knows more — the one who reads a lot or the one who travels a lot. If you ask me, you need both."
-                      data-tr="“Çok gezen mi bilir, çok okuyan mı?” diye sorarlar; bana kalırsa ikisini birlikte yapmak gerekiyor.">
-            There is an old Turkish saying asking who knows more — the one who reads a lot or the one who travels a lot. If you ask me, you need both.
+                      data-en="Who knows more — the one who travels, or the one who reads? For me, the one who does both."
+                      data-tr="Çok gezen mi bilir, çok okuyan mı? Bence ikisini de yapan.">
+            Who knows more — the one who travels, or the one who reads? For me, the one who does both.
           </blockquote>
           <p class="sec-intro"
              data-en="Frames from my trip to Saudi Arabia — desert light, evening architecture, and walking through unfamiliar streets."
@@ -262,31 +416,31 @@
           </p>
         </div>
 
-        <div class="gallery-four">
+        <div class="gallery-four reveal">
           <figure class="photo-card" data-group="travel">
             <div class="photo-frame is-port-34">
-              <img src="assets/photos/saudi-1.jpg" alt="Arabian Desert — Golden sand dunes" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
+              <img src="assets/photos/saudi-1.jpg" alt="Arabian Desert — Golden sand dunes" loading="lazy" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
               <div class="photo-slot"><span>SAUDI ARABIA · 01</span><small>assets/photos/saudi-1.jpg</small></div>
             </div>
           </figure>
 
           <figure class="photo-card" data-group="travel">
             <div class="photo-frame is-port-34">
-              <img src="assets/photos/saudi-4.jpg" alt="Arabian Desert — Quad biking across the dunes" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
+              <img src="assets/photos/saudi-4.jpg" alt="Arabian Desert — Quad biking across the dunes" loading="lazy" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
               <div class="photo-slot"><span>SAUDI ARABIA · 02</span><small>assets/photos/saudi-4.jpg</small></div>
             </div>
           </figure>
 
           <figure class="photo-card" data-group="travel">
             <div class="photo-frame is-port-34">
-              <img src="assets/photos/saudi-2.jpg" alt="Saudi Arabia — Evening lights and promenade" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
+              <img src="assets/photos/saudi-2.jpg" alt="Saudi Arabia — Evening lights and promenade" loading="lazy" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
               <div class="photo-slot"><span>SAUDI ARABIA · 03</span><small>assets/photos/saudi-2.jpg</small></div>
             </div>
           </figure>
 
           <figure class="photo-card" data-group="travel">
             <div class="photo-frame is-port-34">
-              <img src="assets/photos/saudi-3.jpg" alt="Saudi Arabia — Daytime street and sandstone architecture" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
+              <img src="assets/photos/saudi-3.jpg" alt="Saudi Arabia — Daytime street and sandstone architecture" loading="lazy" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
               <div class="photo-slot"><span>SAUDI ARABIA · 04</span><small>assets/photos/saudi-3.jpg</small></div>
             </div>
           </figure>
@@ -295,7 +449,7 @@
 
       <!-- Dedicated Hatay Corner (Elden Ele Kitap — TOG) -->
       <section class="section" id="hatay" aria-labelledby="hatay-title">
-        <div class="hatay-corner">
+        <div class="hatay-corner reveal">
           <div class="hatay-head">
             <span class="hatay-kicker" data-en="FIELDWORK · HATAY · MAY 16–20, 2026" data-tr="SAHA GÖNÜLLÜLÜĞÜ · HATAY · 16–20 MAYIS 2026">FIELDWORK · HATAY · MAY 16–20, 2026</span>
             <h2 id="hatay-title" class="sec-title" data-en="Hatay — Elden Ele Kitap" data-tr="Hatay — Elden Ele Kitap">Hatay — Elden Ele Kitap</h2>
@@ -309,14 +463,14 @@
           <div class="gallery-landscape is-hatay">
             <figure class="photo-card" data-group="hatay">
               <div class="photo-frame is-card">
-                <img class="img-top" src="assets/photos/hatay-1.jpg" alt="Ahmet Faruk Yakan — Elden Ele Kitap Hatay volunteer badge" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
+                <img class="img-top" src="assets/photos/hatay-1.jpg" alt="Ahmet Faruk Yakan — Elden Ele Kitap Hatay volunteer badge" loading="lazy" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
                 <div class="photo-slot"><span>HATAY · 01</span><small>assets/photos/hatay-1.jpg</small></div>
               </div>
             </figure>
 
             <figure class="photo-card" data-group="hatay">
               <div class="photo-frame is-card">
-                <img src="assets/photos/hatay-2.jpg" alt="Marmara TOG and Uludağ TOG volunteer team in Hatay" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
+                <img src="assets/photos/hatay-2.jpg" alt="Marmara TOG and Uludağ TOG volunteer team in Hatay" loading="lazy" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
                 <div class="photo-slot"><span>HATAY · 02</span><small>assets/photos/hatay-2.jpg</small></div>
               </div>
             </figure>
@@ -326,11 +480,11 @@
 
       <!-- Also (Experience, Education, Certificates, Campus Summits, Languages & Tools) -->
       <section class="section" id="also" aria-labelledby="also-title">
-        <div class="sec-head">
+        <div class="sec-head reveal">
           <h2 id="also-title" class="sec-title" data-en="Also" data-tr="Ayrıca">Also</h2>
         </div>
 
-        <div class="also-two-col">
+        <div class="also-two-col reveal">
           <div>
             <h3 class="also-label" data-en="Experience & Community" data-tr="Deneyim ve Topluluk">Experience &amp; Community</h3>
             <div class="also-list">
@@ -406,26 +560,26 @@
         </div>
 
         <!-- Compact Campus & Summits Photo Strip -->
-        <div class="summits-strip">
+        <div class="summits-strip reveal">
           <h3 class="also-label" data-en="Campus & Summits" data-tr="Kampüs ve Zirveler">Campus &amp; Summits</h3>
           <div class="gallery-landscape is-compact">
             <figure class="photo-card" data-group="summits">
               <div class="photo-frame is-card">
-                <img src="assets/photos/summit-1.jpg" alt="IEEE Marmara FuturistiCS Summit team" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
+                <img src="assets/photos/summit-1.jpg" alt="IEEE Marmara FuturistiCS Summit team" loading="lazy" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
                 <div class="photo-slot"><span>IEEE MARMARA · 01</span><small>assets/photos/summit-1.jpg</small></div>
               </div>
             </figure>
 
             <figure class="photo-card" data-group="summits">
               <div class="photo-frame is-card">
-                <img src="assets/photos/summit-2.jpg" alt="IEEE Marmara stage plaque presentation" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
+                <img src="assets/photos/summit-2.jpg" alt="IEEE Marmara stage plaque presentation" loading="lazy" onload="this.closest('.photo-card').classList.add('has-photo')" onerror="this.style.display='none'">
                 <div class="photo-slot"><span>SUMMIT · 02</span><small>assets/photos/summit-2.jpg</small></div>
               </div>
             </figure>
           </div>
         </div>
 
-        <div class="also-footer-row">
+        <div class="also-footer-row reveal">
           <div>
             <h3 class="also-label" data-en="Languages" data-tr="Yabancı Dil">Languages</h3>
             <p class="also-plain" data-en="Turkish (Native), English (A2–B1)" data-tr="Türkçe (Ana Dil), İngilizce (A2–B1)">Turkish (Native), English (A2–B1)</p>
@@ -454,6 +608,9 @@
       </div>
     </footer>
   </div>
+
+  <!-- Quiet Back-to-Top Button -->
+  <button type="button" class="back-top" id="backTop" aria-label="Back to top" hidden>↑</button>
 
   <!-- Toast & Lightbox -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
