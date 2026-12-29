@@ -1258,6 +1258,16 @@ html[data-theme="dark"] .filter-pill.is-active {
   margin-bottom: 0;
 }
 
+.gallery-landscape.is-travel-night {
+  margin-top: 16px;
+}
+
+.gallery-three {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
 .gallery-four {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1611,6 +1621,10 @@ html[data-theme="dark"] .filter-pill.is-active {
 
   .gallery-four {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gallery-three {
+    grid-template-columns: 1fr;
   }
 
   .hatay-corner {
