@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="stylesheet" href="styles.css?v=9">
   <script>
     (function () {
       var saved = localStorage.getItem('afy_editorial_theme');
@@ -208,22 +208,30 @@
             </div>
           </article>
 
-          <!-- Project 2 (Flipped): DAC'24 Yapı Kredi Fraud Detection + Interactive Threshold Drawer -->
+          <!-- Project 2 (Flipped): DAC'24 Yapı Kredi Fraud Detection + Official Kaggle Competition Visual -->
           <article class="proj-row is-flipped reveal">
             <div class="proj-visual">
-              <div class="editorial-frame">
-                <div class="ef-top">
-                  <span>DAC'24 · YAPI KREDİ TEKNOLOJİ</span>
-                  <strong>Fraud ML</strong>
-                </div>
-                <div class="ef-center">
-                  <div class="ef-big">Precision ↔ Recall</div>
-                  <p class="ef-sub">High-Volume Retail Basket Pipelines · Class Imbalance</p>
-                </div>
-                <div class="ef-steps">
-                  <span>Python ETL</span>
-                  <span>Imbalance Handling</span>
-                  <span>Risk Scoring</span>
+              <div class="editorial-frame is-media">
+                <button type="button" class="proj-media-btn is-doc"
+                        data-lb-src="assets/photos/dac24-kaggle.png"
+                        data-lb-cap-en="DAC'24 — BÜYAK Data & Analytics Challenge · Yapı Kredi Teknoloji (Kaggle)"
+                        data-lb-cap-tr="DAC'24 — BÜYAK Veri ve Analitik Yarışması · Yapı Kredi Teknoloji (Kaggle)"
+                        aria-label="View DAC'24 Kaggle screenshot">
+                  <img src="assets/photos/dac24-kaggle.png" alt="DAC'24 Yapı Kredi Teknoloji Kaggle competition overview">
+                </button>
+                <div class="ef-body">
+                  <div class="ef-top">
+                    <span>DAC'24 · YAPI KREDİ TEKNOLOJİ</span>
+                    <strong>Fraud ML</strong>
+                  </div>
+                  <p class="ef-sub">Precision ↔ Recall · Class Imbalance · 37 Teams · 273 Submissions</p>
+                  <button type="button" class="proof-btn"
+                          data-lb-src="assets/photos/dac24-kaggle.png"
+                          data-lb-cap-en="DAC'24 — BÜYAK Data & Analytics Challenge · Yapı Kredi Teknoloji (Kaggle)"
+                          data-lb-cap-tr="DAC'24 — BÜYAK Veri ve Analitik Yarışması · Yapı Kredi Teknoloji (Kaggle)">
+                    <span data-en="View Kaggle competition overview" data-tr="Kaggle yarışma görselini büyüt">View Kaggle competition overview</span>
+                    <span aria-hidden="true">↗</span>
+                  </button>
                 </div>
               </div>
             </div>
@@ -799,6 +807,6 @@
     <p class="lightbox-caption" id="lightboxCaption"></p>
   </div>
 
-  <script src="script.js?v=8"></script>
+  <script src="script.js?v=9"></script>
 </body>
 </html>

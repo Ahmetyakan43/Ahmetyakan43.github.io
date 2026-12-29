@@ -476,6 +476,17 @@ html[data-theme="dark"] .pill-solid {
   transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+.proj-media-btn.is-doc {
+  background: #ffffff;
+  border-bottom: 1px solid var(--border);
+  padding: 10px 12px;
+}
+
+.proj-media-btn.is-doc img {
+  object-fit: contain;
+  object-position: top center;
+}
+
 .proj-media-btn:hover img {
   transform: scale(1.03);
 }
